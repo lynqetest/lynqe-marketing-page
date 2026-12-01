@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lynque Homepage Mockup</title>
+<title>Lynqe Homepage Mockup</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 <style>
@@ -103,7 +103,9 @@
   .person .photo{aspect-ratio:4/4.3;position:relative}
   .person .photo svg{width:100%;height:100%;display:block}
   .person .ph-label{position:absolute;top:12px;right:12px;font-size:10.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:rgba(0,0,0,.45);padding:4px 8px;border-radius:6px;color:#fff}
-  .person .body{padding:22px}
+  .person .body{padding:28px 24px;flex:1;border-top:3px solid transparent;border-image:var(--grad) 1;background:linear-gradient(145deg,rgba(46,230,197,.06),rgba(108,123,255,.07))}
+  .person .bio{font-size:15px;color:var(--muted);line-height:1.65}
+  .person .role{min-height:42px;line-height:1.4}
   .person h3{font-size:21px}
   .person .role{font-size:13.5px;color:var(--accent);font-weight:600;margin:4px 0 14px}
   .person q{display:block;font-size:14.5px;color:var(--muted);quotes:"“" "”"}
@@ -179,7 +181,7 @@
         <rect x="2" y="9" width="18" height="16" rx="8" fill="none" stroke="url(#lg)" stroke-width="3.5"/>
         <rect x="14" y="9" width="18" height="16" rx="8" fill="none" stroke="url(#lg)" stroke-width="3.5"/>
       </svg>
-      Lynque
+      Lynqe
     </a>
     <div class="nav-links">
       <a href="#services">Services</a><a href="#audit">Free audit</a><a href="#team">Principals</a><a href="#process">How we work</a>
@@ -194,7 +196,7 @@
     <div>
       <span class="eyebrow">Integrated growth agency</span>
       <h1>Every channel, <span>linked.</span></h1>
-      <p>Lynque connects your ads, email, customer experience and AI visibility into one growth strategy.</p>
+      <p>Lynqe connects your ads, email, customer experience and AI visibility into one growth strategy.</p>
       <div class="hero-ctas">
         <a class="btn btn-primary" href="#audit">Get your free growth audit →</a>
         <a class="btn btn-ghost" href="#team">Meet the principals</a>
@@ -204,7 +206,7 @@
 
     <!-- Hero visual: channels flowing into one hub -->
     <div class="hub">
-      <svg viewBox="0 0 520 480" role="img" aria-label="Five marketing channels connected to a central Lynque hub">
+      <svg viewBox="0 0 520 480" role="img" aria-label="Five marketing channels connected to a central Lynqe hub">
         <defs>
           <linearGradient id="hg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2ee6c5"/><stop offset="1" stop-color="#6c7bff"/></linearGradient>
           <filter id="glow"><feGaussianBlur stdDeviation="8"/></filter>
@@ -264,7 +266,7 @@
       </div>
       <div class="arrow">→</div>
       <div class="panel">
-        <h4>With Lynque: one line</h4>
+        <h4>With Lynqe: one line</h4>
         <svg viewBox="0 0 400 220" role="img" aria-label="Channels connected along a single line">
           <path class="flow" d="M30 110 C90 40 140 180 200 110 S310 40 370 110" fill="none" stroke="url(#hg)" stroke-width="3"/>
           <g font-family="Inter" font-size="11" font-weight="600" fill="#07101f" text-anchor="middle">
@@ -370,75 +372,23 @@
     <div class="people">
 
       <article class="person">
-        <div class="photo">
-          <svg viewBox="0 0 400 430" aria-label="Portrait placeholder for James Hendrickson">
-            <defs><linearGradient id="p1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1d6f7a"/><stop offset="1" stop-color="#14204a"/></linearGradient></defs>
-            <rect width="400" height="430" fill="url(#p1)"/>
-            <circle cx="320" cy="80" r="120" fill="#2ee6c5" opacity=".12"/>
-            <path d="M60 430 C70 330 130 300 200 300 S330 330 340 430Z" fill="#0d1430"/>
-            <path d="M175 285 h50 v30 q-25 18 -50 0z" fill="#e6b896"/>
-            <ellipse cx="200" cy="200" rx="68" ry="82" fill="#f0c3a0"/>
-            <path d="M132 190 Q130 115 200 112 Q272 115 268 190 Q262 150 200 148 Q140 150 132 190Z" fill="#8a8f99"/>
-            <path d="M175 315 l25 30 l25 -30" fill="none" stroke="#2ee6c5" stroke-width="5"/>
-          </svg>
-          <span class="ph-label">Sample photo</span>
-        </div>
-        <div class="body"><h3>James Hendrickson</h3><div class="role">Growth Strategy &amp; Meta Ads</div>
-          <q>Twenty years of Facebook advertising, and a strategist's eye for how every channel links to growth.</q></div>
+        <div class="body"><h3>Greg Hendrickson</h3><div class="role">Growth Strategy &amp; Meta Ads</div>
+          <p class="bio">“Twenty years of omni-channel marketing and advertising, with a strategist’s eye for how every channel links to growth.”</p></div>
       </article>
 
       <article class="person">
-        <div class="photo">
-          <svg viewBox="0 0 400 430" aria-label="Portrait placeholder for Andrew Wilson">
-            <defs><linearGradient id="p2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a3fa8"/><stop offset="1" stop-color="#151a3d"/></linearGradient></defs>
-            <rect width="400" height="430" fill="url(#p2)"/>
-            <g stroke="#6c7bff" stroke-width="1.5" opacity=".35" fill="none"><path d="M20 60h80v40h60"/><path d="M380 120h-70v50h-40"/><circle cx="160" cy="100" r="5"/><circle cx="270" cy="170" r="5"/></g>
-            <path d="M60 430 C70 330 130 300 200 300 S330 330 340 430Z" fill="#232a55"/>
-            <path d="M175 285 h50 v30 q-25 18 -50 0z" fill="#d9a982"/>
-            <ellipse cx="200" cy="200" rx="66" ry="80" fill="#e8b892"/>
-            <path d="M134 185 Q128 105 205 108 Q275 112 266 185 Q258 140 200 140 Q145 140 134 185Z" fill="#4b3424"/>
-            <rect x="150" y="190" width="40" height="22" rx="8" fill="none" stroke="#141a33" stroke-width="4"/><rect x="210" y="190" width="40" height="22" rx="8" fill="none" stroke="#141a33" stroke-width="4"/><path d="M190 198h20" stroke="#141a33" stroke-width="4"/>
-          </svg>
-          <span class="ph-label">Sample photo</span>
-        </div>
-        <div class="body"><h3>Andrew Wilson</h3><div class="role">AI &amp; Automation</div>
-          <q>Built a full website, app and social automation platform with AI in under a year.</q></div>
+        <div class="body"><h3>Andrew Wilson</h3><div class="role">AI Development &amp; Automation</div>
+          <p class="bio">Principal driving multiple businesses with AI for website development, app development, social automation, and SEO/AEO. 30 years building growth.</p></div>
       </article>
 
       <article class="person">
-        <div class="photo">
-          <svg viewBox="0 0 400 430" aria-label="Portrait placeholder for Kevin Milani">
-            <defs><linearGradient id="p3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2b7a4b"/><stop offset="1" stop-color="#122038"/></linearGradient></defs>
-            <rect width="400" height="430" fill="url(#p3)"/>
-            <circle cx="90" cy="90" r="34" fill="none" stroke="#2ee6c5" stroke-width="6" opacity=".25"/><path d="M114 114 l36 36" stroke="#2ee6c5" stroke-width="8" opacity=".25" stroke-linecap="round"/>
-            <path d="M60 430 C70 330 130 300 200 300 S330 330 340 430Z" fill="#e9ecf5"/>
-            <path d="M188 300 l12 60 l12 -60" fill="#1a2350"/>
-            <path d="M175 285 h50 v30 q-25 18 -50 0z" fill="#c99470"/>
-            <ellipse cx="200" cy="200" rx="68" ry="82" fill="#d8a47c"/>
-            <path d="M132 180 Q135 110 200 110 Q265 110 268 180 Q250 135 200 138 Q150 135 132 180Z" fill="#2a211c"/>
-            <path d="M150 250 Q200 300 250 250 Q240 285 200 290 Q160 285 150 250Z" fill="#2a211c" opacity=".85"/>
-          </svg>
-          <span class="ph-label">Sample photo</span>
-        </div>
         <div class="body"><h3>Kevin Milani</h3><div class="role">Google Search</div>
-          <q>Decades of turning search intent into customers.</q></div>
+          <p class="bio">“Decades of Google Search experience scaling businesses from thousands to millions in profitable spend”</p></div>
       </article>
 
       <article class="person">
-        <div class="photo">
-          <svg viewBox="0 0 400 430" aria-label="Portrait placeholder for Simon Orth">
-            <defs><linearGradient id="p4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a3d6b"/><stop offset="1" stop-color="#171a3f"/></linearGradient></defs>
-            <rect width="400" height="430" fill="url(#p4)"/>
-            <g fill="#ff9ec7" opacity=".2"><rect x="300" y="40" width="22" height="60" rx="4"/><rect x="330" y="20" width="22" height="80" rx="4"/><rect x="360" y="0" width="22" height="100" rx="4"/></g>
-            <path d="M60 430 C70 330 130 300 200 300 S330 330 340 430Z" fill="#3a2b52"/>
-            <path d="M175 285 h50 v30 q-25 18 -50 0z" fill="#efc4a6"/>
-            <ellipse cx="200" cy="200" rx="66" ry="80" fill="#f6d0b2"/>
-            <path d="M130 195 Q120 100 200 104 Q285 100 270 195 Q270 145 230 135 Q200 160 160 140 Q135 150 130 195Z" fill="#c98f4f"/>
-          </svg>
-          <span class="ph-label">Sample photo</span>
-        </div>
-        <div class="body"><h3>Simon Orth</h3><div class="role">Paid Social, Shopping &amp; Conversion</div>
-          <q>Facebook ads, Google Shopping and AI-driven conversion optimization, so more clicks become sales.</q></div>
+        <div class="body"><h3>Simon Orth</h3><div class="role">Google and Meta Shopping and Conversion</div>
+          <p class="bio">25 years of Google Shopping, Meta Shopping and deep conversion expertise with custom AI tools to optimize exposure, sales and ROI.</p></div>
       </article>
 
     </div>
@@ -499,7 +449,7 @@
       <h2>Let's link it all together.</h2>
       <p>30 minutes with a principal. Walk away with a clear plan, whether you hire us or not.</p>
       <div class="hero-ctas" style="justify-content:center">
-        <a class="btn btn-primary" href="#">Book a strategy call →</a>
+        <a class="btn btn-primary" href="https://calendly.com/greg-hendrickson/stragegy-call-lynqe-complimentary">Book a Strategy Call →</a>
         <a class="btn btn-ghost" href="#audit">Or run the free audit</a>
       </div>
     </div>
@@ -507,7 +457,7 @@
 </section>
 
 <footer>
-  <div class="wrap"><span>© 2026 Lynque · agency.lynque.com</span><span>Paid Media · Email &amp; CRM · CX · Apps &amp; Automation · AI Visibility</span></div>
+  <div class="wrap"><span>© 2026 Lynqe · agency.lynqe.com</span><span>Paid Media · Email &amp; CRM · CX · Apps &amp; Automation · AI Visibility</span></div>
 </footer>
 
 </body>
